@@ -2,10 +2,10 @@
 A set of principles to ensure that data are shared in a way that enables & enhances reuse by humans and machines.
 
 ## FAIR
-Findable: data and materials enriched with metadata assigned with a unique ID
-Accessible: data and metadata stored in a trusted repository with an open and free protocol
-Interoperable: capacity of data to be analyzed and merged with similar data
-Reusable: well-described so that they can be replicated and/or combined in different settings
+* Findable: data and materials enriched with metadata assigned with a unique ID
+* Accessible: data and metadata stored in a trusted repository with an open and free protocol
+* Interoperable: capacity of data to be analyzed and merged with similar data
+* Reusable: well-described so that they can be replicated and/or combined in different settings
 
 ## Learning Takeaways
 * FAIR data doesn't have to be open. Data with PHI is a good example.
