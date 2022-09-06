@@ -24,6 +24,6 @@ Metadata uses a formal, accessible, shared, and applicable language for knowledg
 Just because something is available, doesn't mean you have the rights to use it. Metadata should have a plurality of accurate and relevant attributes (the same components are related and defined), released with a clear and accessible data usage license, data are associated with their provenance, and data meet domain-relevant community standards. You should have rick documentation and clear usage licenses.
 
 ## Resources
-[FAIR Assessment Tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/)
-[US Core Data for Interoperability](https://www.healthit.gov/isa/united-states-core-data-interoperability-uscdi)
-[NCVHS Reports and Recommendation Letters for Data Interoperability](https://ncvhs.hhs.gov/reports/)
+* [FAIR Assessment Tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/)
+* [US Core Data for Interoperability](https://www.healthit.gov/isa/united-states-core-data-interoperability-uscdi)
+* [NCVHS Reports and Recommendation Letters for Data Interoperability](https://ncvhs.hhs.gov/reports/)
