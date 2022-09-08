@@ -1,0 +1,1 @@
+These pages are for content learned during the [FOSS workshops](https://cyverse-learning-materials.github.io/foss/schedule/).
