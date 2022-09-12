@@ -7,7 +7,7 @@ This Wiki is for the Roots for Resilience Research Assistanship. Learn more abou
 - [ ] just cool that you can create a list in GitHub! Might be helpful for sharing if there are bugs in code in the future.
 
 # Updates
-*9/14/2022: This week I set up my notebook for the R4R cohort, and this is the first edition of the notebook for the 9/14 deadline. Feel free to navigate the pages on the right, and see updates down below for my learning progress so far.
+* 9/14/2022: This week I set up my notebook for the R4R cohort, and this is the first edition of the notebook for the 9/14 deadline. Feel free to navigate the pages on the right, and see updates down below for my learning progress so far.
 
 ## Previous Updates
 * 9/8/2022: This week we started the pre-workshop for FOSS, and learned about the differences between open science and FAIR principles. Check out the associated new pages for: Docker, FAIR principles, and FOSS workshops for learning activities.
