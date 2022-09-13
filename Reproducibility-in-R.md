@@ -43,6 +43,24 @@ Here are some helpful commands I learned and notes for this session
 * Can get list of commits using `git log`
 * To go back to an original commit you can use `git log` and copy the number for the commit, then use `git diff [number]` to go back to a previous version
 
-## Sharing with GitHub
-We learned the difference between Git (which we learned last time), and GitHub. They shared about the importance of GitHub again in order to share projects publicly, collaborate with others, displays commits and logs much better than the log in Git.
+## 9/13 Sharing with GitHub
+We learned the difference between Git (which we learned last time), and GitHub. They shared about the importance of GitHub again in order to share projects publicly, collaborate with others, displays commits and logs much better than the log in Git. We followed [this tutorial from the SW Carpentry](https://swcarpentry.github.io/shell-novice/setup.html)
 
+Here are some helpful commands I learned and notes for this session:
+* Moving files with `mv`, first argument is path to file to be moved, second argument is path to where it should be moved to
+* Create `.gitignore` as a text file, type paths/names of files you do NOT want git to track
+* Must be named `.gitignore`
+* Should be located in the main repository folder
+* Can list files by name, entire directories, wildcard with file extensions (e.g., *.pdf)
+* Exceptions to wildcard can be made with ! in front of a particular path/file name
+* Create file with `touch`  and the file name/extension that you want
+* Remove files with `rm` and file name
+* Security keys (ssh keys) on your computer, share public key to GitHub
+* To check `.ssh/ folder, ls -al ~/.ssh`
+* `ssh-keygen -t ed25519 -C "[youremailaddress@yourdomain.edu](mailto:youremailaddress@yourdomain.edu)"`  or can name something like "Jessica@UA_laptop"
+* Add or don't add password
+* `cat ~/.ssh/id_ed25519.pub`
+* Copy and paste output (with right click on a Windows) to a new SSH key on GitHub; name something that identifies which computer/machine the private key is located on, e.g. "Jessica@UA_laptop"
+* `git remote add origin git@github.com:username/reponame.git` to add the connection to the repo name
+*` git remote -v`  to check that your remotes are set up correctly
+* `git push origin main/master` to amend to GitHub repo
