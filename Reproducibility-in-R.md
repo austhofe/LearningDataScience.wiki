@@ -43,5 +43,6 @@ Here are some helpful commands I learned and notes for this session
 * Can get list of commits using `git log`
 * To go back to an original commit you can use `git log` and copy the number for the commit, then use `git diff [number]` to go back to a previous version
 
-
+## Sharing with GitHub
+We learned the difference between Git (which we learned last time), and GitHub. They shared about the importance of GitHub again in order to share projects publicly, collaborate with others, displays commits and logs much better than the log in Git.
 
