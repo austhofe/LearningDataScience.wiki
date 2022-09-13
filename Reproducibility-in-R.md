@@ -57,7 +57,7 @@ Here are some helpful commands I learned and notes for this session:
 * Remove files with `rm` and file name
 * Security keys (ssh keys) on your computer, share public key to GitHub
 * To check `.ssh/ folder, ls -al ~/.ssh`
-* `ssh-keygen -t ed25519 -C "[youremailaddress@yourdomain.edu](mailto:youremailaddress@yourdomain.edu)"`  or can name something like "Jessica@UA_laptop"
+* `ssh-keygen -t ed25519 -C [youremailaddress@yourdomain.edu]` or can name something like "Jessica@UA_laptop"
 * Add or don't add password
 * `cat ~/.ssh/id_ed25519.pub`
 * Copy and paste output (with right click on a Windows) to a new SSH key on GitHub; name something that identifies which computer/machine the private key is located on, e.g. "Jessica@UA_laptop"
