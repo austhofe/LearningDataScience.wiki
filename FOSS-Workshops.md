@@ -1,6 +1,16 @@
 This page is for content learned during the [FOSS workshops](https://cyverse-learning-materials.github.io/foss/schedule/).
 
-[Link to Pre-FOSS Workshop](https://www.youtube.com/playlist?list=PL38WPXpo-ZW3CRC8m7hukwvxL7eZPq0vH)
+# Pre-FOSS Workshop
+* [Link to Pre-FOSS Workshop](https://www.youtube.com/playlist?list=PL38WPXpo-ZW3CRC8m7hukwvxL7eZPq0vH)
+
+## Notes
+* Command line interface: how you can navigate and talk with the computer, where you type
+* Shell interface: commands and sending them, when you type enter
+* Terminal: the window itself which opens the command line, which sends information using shell scripts (the language)
+* The command line interface in Windows does not work with Unix
+* `~$ man ls` gives you the manual for the ls command, navigate up and down with the arrow keys
+* `ls -a -l -h` -a gives you all the files, -l gives you a longer description, and -h is human readable
+
 
 # Docker
 As part of the pre-workshops for FOSS we needed to download and install Docker. Since I am a Windows user, I also needed to install a Windows Subsystem for Linux (WSL), and Ubuntu in order to execute some of the commands we'll be working on. I went through [this tutorial](https://github.com/docker/getting-started) which helps you learn the basics of images, containers, and working with Docker Desktop.
