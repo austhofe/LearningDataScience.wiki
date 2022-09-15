@@ -74,3 +74,21 @@ When you're ready to push changes to GitHub, you need to send a pull request and
 * `git add 03-plots.R`
 * `git commit - m "Comment"`
 * `git push origin exp2`
+* Session #4 notes (branches and forking with GitHub) from Jessica
+* git pull to pull changes down from GitHub
+* git branch to see what branches there are
+* git checkout -b make new branch and move there
+* git log to check commits, hit q to close out of the log
+* git checkout branch-name to move between branches
+* git push origin branch-name to push a branch to GitHub
+* git checkout main/master , git merge branch-name to merge branch into main/master
+* git branch -d branch-name to delete (after merging)
+* git push origin main/master to push the merged main branch to GitHub
+* git branch -D branch-name to delete (even if commits are not merged)
+* After branch is pushed, can open pull request (PR)
+* PR can be merged on GitHub
+* git checkout main/master , git pull origin main/master to pull changes from GitHub to our local repo
+* Fork button to make your own copy of the repository on your GitHub account
+* pwd and cd  to move to directory where you want to make a local copy of the GitHub repo
+* git clone git@github.com:username/reponanme to clone (make local copy) to your computer
+* cd plant-research-compendium-ex  to get into the new repo
