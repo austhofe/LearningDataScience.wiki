@@ -10,6 +10,9 @@ This page is for content learned during the [FOSS workshops](https://cyverse-lea
 * The command line interface in Windows does not work with Unix
 * `~$ man ls` gives you the manual for the ls command, navigate up and down with the arrow keys
 * `ls -a -l -h` -a gives you all the files, -l gives you a longer description, and -h is human readable
+* I realized a lot of these commands are the same we used in the R for Reproducibility workshop! So that's exciting to know there's a lot of overlap between Unix command line code and R code in the RStudio terminal.
+** `mkdir` make a directory, `touch` create empty file, `nano` or `vim` text editors, `mv` move command, `cp` copy `rm` remove command
+
 
 
 # Docker
