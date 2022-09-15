@@ -64,3 +64,13 @@ Here are some helpful commands I learned and notes for this session:
 * `git remote add origin git@github.com:username/reponame.git` to add the connection to the repo name
 *` git remote -v`  to check that your remotes are set up correctly
 * `git push origin main/master` to amend to GitHub repo
+
+## 9/15 Branching and Collaborating on GitHub
+When you're ready to push changes to GitHub, you need to send a pull request and then update your local computer. Here is a [tutorial](http://erdavenport.github.io/git-lessons/10-branching.html) to help.
+* Make sure you're in the right directory `cd ./pilot-analyses`
+* `git remote add origin git@github.com:austhofe/pilot-analyses.git`
+* `git remote -v`
+* `git checkout -b exp2`
+* `git add 03-plots.R`
+* `git commit - m "Comment"`
+* `git push origin exp2`
