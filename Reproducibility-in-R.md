@@ -68,32 +68,30 @@ Here are some helpful commands I learned and notes for this session:
 ## 9/15 Branching and Collaborating on GitHub
 When you're ready to push changes to GitHub, you need to send a pull request and then update your local computer. Here is a [tutorial](http://erdavenport.github.io/git-lessons/10-branching.html) to help.
 * Make sure you're in the right directory `cd ./pilot-analyses`
-* `git remote add origin git@github.com:austhofe/pilot-analyses.git`
-* `git remote -v`
-* `git checkout -b exp2`
-* `git add 03-plots.R`
-* `git commit - m "Comment"`
-* `git push origin exp2`
 * Session #4 notes (branches and forking with GitHub) from Jessica
-* git pull to pull changes down from GitHub
-* git branch to see what branches there are
-* git checkout -b make new branch and move there
-* git log to check commits, hit q to close out of the log
-* git checkout branch-name to move between branches
-* git push origin branch-name to push a branch to GitHub
-* git checkout main/master , git merge branch-name to merge branch into main/master
-* git branch -d branch-name to delete (after merging)
-* git push origin main/master to push the merged main branch to GitHub
-* git branch -D branch-name to delete (even if commits are not merged)
+  - No matter what, you need to delete your branch on GitHub AND on your local
+* `git pull` to pull changes down from GitHub
+* `git branch` to see what branches there are
+* `git checkout -b` make new branch and move there
+* `git log` to check commits, hit q to close out of the log
+* `git checkout branch-name` to move between branches
+* `git push origin branch-name` to push a branch to GitHub
+* `git checkout main/master` , `git merge branch-name` to merge branch into main/master
+* `git branch -d branch-name` to delete (after merging)
+* `git push origin main/master` to push the merged main branch to GitHub
+* `git branch -D branch-name` to delete (even if commits are not merged)
 * After branch is pushed, can open pull request (PR)
 * PR can be merged on GitHub
-* git checkout main/master , git pull origin main/master to pull changes from GitHub to our local repo
+* `git checkout main/master` , `git pull origin main/master` to pull changes from GitHub to our local repo
 * Fork button to make your own copy of the repository on your GitHub account
-* pwd and cd  to move to directory where you want to make a local copy of the GitHub repo
-* git clone git@github.com:username/reponanme to clone (make local copy) to your computer
-* cd plant-research-compendium-ex  to get into the new repo
+* `pwd` and `cd`  to move to directory where you want to make a local copy of the GitHub repo
+* `git clone git@github.com:username/reponanme` to clone (make local copy) to your computer
+* `cd plant-research-compendium-ex`  to get into the new repo
 
 # 9/20 Project Management
+* upstream means another persons GitHub project, origin is your own personal GitHub, local is our local computer
+* if you're producing a lot of figures or datasets, you might not want Git to track them, so you could include them in .gitignore so that it doesn't need to be tracked along commits. Then when you're ready to share final files, you could remove them from .gitignore
+* modularizing your code into smaller scripts (clean, plot, model, etc.) can help readability rather than keeping it all in one script
 * You usually only `fork` a repo for yourself once, and then `clone` it to get a local copy once per computer
 * Can update local repo due to changes in upstream repo using `git fetch` and `git merge` (we’ll do this in a later session)
 * Research compendium: a way of organizing your research projects to make them more reproducible and understandable
