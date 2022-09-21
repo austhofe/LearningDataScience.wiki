@@ -92,3 +92,15 @@ When you're ready to push changes to GitHub, you need to send a pull request and
 * pwd and cd  to move to directory where you want to make a local copy of the GitHub repo
 * git clone git@github.com:username/reponanme to clone (make local copy) to your computer
 * cd plant-research-compendium-ex  to get into the new repo
+
+# 9/20 Project Management
+* You usually only `fork` a repo for yourself once, and then `clone` it to get a local copy once per computer
+* Can update local repo due to changes in upstream repo using `git fetch` and `git merge` (we’ll do this in a later session)
+* Research compendium: a way of organizing your research projects to make them more reproducible and understandable
+* Example folders that can go in compendium include `data_raw`, `data_clean`, `scripts`, `figs`, `docs`, `src`
+* Lots of research compendium resources here: https://research-compendium.science/
+* Modularize by splitting your long multi-step coding scripts into a set of scripts that are interrelated
+* Each project folder can be a git repo and/or an RStudio project
+* Folders turned into an RStudio project will have a .Rproj file in it
+* Blog post by Jenny Bryan on RStudio Projects and why not to use `setwd` in your R scripts: https://www.tidyverse.org/blog/2017/12/workflow-vs-script/
+* Turn off saving the workspace: Tools --> Global Options --> Basic --> Workspace section, then uncheck the “Restore .RData into workspace at startup” and turn “Save workspace to .RData on exit” to “Never”
