@@ -102,3 +102,27 @@ When you're ready to push changes to GitHub, you need to send a pull request and
 * Folders turned into an RStudio project will have a .Rproj file in it
 * Blog post by Jenny Bryan on RStudio Projects and why not to use `setwd` in your R scripts: https://www.tidyverse.org/blog/2017/12/workflow-vs-script/
 * Turn off saving the workspace: Tools --> Global Options --> Basic --> Workspace section, then uncheck the “Restore .RData into workspace at startup” and turn “Save workspace to .RData on exit” to “Never”
+
+# 9/22 Pushing to upstream repos in GitHub, Functions and If Statements
+* Session #6 notes:
+* `git fetch upstream` - but upstream doesn't exist!
+* `git remote add upstream git@github.com:cct-datascience/plant-research-compendium-ex.git`  to connect local repo with the upstream / cct-datascience copy
+* `git fetch upstream` bring down the changes from the upstream repo
+* `git log upstream/master ^master` see commits from upstream master not in local master
+* `git merge upstream/master` commits the commits to your local master (or whichever branch you are on)
+* `git push origin master` put local updates to origin
+* Also now an option to 'sync fork' on GitHub - to sync upstream and origin, but would still need to pull down the changes to local
+* `git checkout -b new-branch-name` to create a new branch
+* If you find yourself copying + pasting code, could writing a custom function help?
+* Function outline:
+* function_name <- function(input) {
+*                  output_value <- do_something(input)
+*                  return(output_value)
+*  }
+* To comment or uncomment multiple lines: control or command + shift + c
+* Between curly brackets {} is plain R code
+* Between parentheses () are the arguments of a function, separated by commas
+* If statement outline:
+* if (the conditional statement is TRUE) {
+*    do something
+* }
