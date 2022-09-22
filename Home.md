@@ -3,8 +3,9 @@
 This Wiki is for the Roots for Resilience Research Assistanship. Learn more about [Roots for Resilience](https://datascience.arizona.edu/r4r) from the UArizona Data Science Institute.
 
 ## Tasklist
-- [ ] 
-- [ ] 
+- [ ] Determine a project to use for the R for Reproducibility workshop, maybe the Rain analysis?
+- [ ] Write a function to merge PRISM data, maybe a loop?
+- [ ] See if python-climate-indices would be a good option for getting drought data for thesis project
 
 # Updates
 * 9/21/2022: This week we started the FOSS workshops and discussed open science. I also attended the Reproducibility in R workshops where we learned about branches and forking in GitHub and overall project management using git and GitHub. 
