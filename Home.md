@@ -6,6 +6,7 @@ This Wiki is for the Roots for Resilience Research Assistanship. Learn more abou
 - [ ] Determine a project to use for the R for Reproducibility workshop, maybe the Rain analysis?
 - [ ] Write a function to merge PRISM data, maybe a loop?
 - [ ] See if python-climate-indices would be a good option for getting drought data for thesis project
+- [ ] [Cyverse Intro Training](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account)
 
 # Updates
 * 9/21/2022: This week we started the FOSS workshops and discussed open science. I also attended the Reproducibility in R workshops where we learned about branches and forking in GitHub and overall project management using git and GitHub. 
