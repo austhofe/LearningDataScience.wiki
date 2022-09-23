@@ -13,7 +13,8 @@ This page is for content learned during the [FOSS workshops](https://cyverse-lea
 * I realized a lot of these commands are the same we used in the R for Reproducibility workshop! So that's exciting to know there's a lot of overlap between Unix command line code and R code in the RStudio terminal.
 ** `mkdir` make a directory, `touch` create empty file, `nano` or `vim` text editors, `mv` move command, `cp` copy `rm` remove command
 
-
-
 # Docker
 As part of the pre-workshops for FOSS we needed to download and install Docker. Since I am a Windows user, I also needed to install a Windows Subsystem for Linux (WSL), and Ubuntu in order to execute some of the commands we'll be working on. I went through [this tutorial](https://github.com/docker/getting-started) which helps you learn the basics of images, containers, and working with Docker Desktop.
+
+# To Do List
+- [ ] Go through the cyverse MOOC before next class:https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account 
