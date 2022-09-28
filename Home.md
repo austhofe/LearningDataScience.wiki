@@ -4,9 +4,9 @@ This Wiki is for the Roots for Resilience Research Assistanship. Learn more abou
 
 ## Tasklist
 - [ ] Determine a project to use for the R for Reproducibility workshop, maybe the Rain analysis?
-- [ x ] Write a function to merge PRISM data, maybe a loop?
+- [x] Write a function to merge PRISM data, maybe a loop?
 - [ ] See if python-climate-indices would be a good option for getting drought data for thesis project
-- [ x ] [Cyverse Intro Training](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account)
+- [x] [Cyverse Intro Training](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account)
 
 # Updates
 * 9/28/2022: This week we discussed project management in the FOSS workshops. I really liked the idea of a binding document for a project that details expectations, who is doing what, and the goals/objectives for a project. I was really intimidated about the research object...it seems like a massive project that would take a long time to complete. I'm hoping with the FOSS workshops we'll get more understanding of how to do this type of work in the future.
