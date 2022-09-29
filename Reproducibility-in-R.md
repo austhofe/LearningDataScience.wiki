@@ -104,7 +104,6 @@ When you're ready to push changes to GitHub, you need to send a pull request and
 * Turn off saving the workspace: Tools --> Global Options --> Basic --> Workspace section, then uncheck the “Restore .RData into workspace at startup” and turn “Save workspace to .RData on exit” to “Never”
 
 # 9/22 Pushing to upstream repos in GitHub, Functions and If Statements
-* Session #6 notes:
 * `git fetch upstream` - but upstream doesn't exist!
 * `git remote add upstream git@github.com:cct-datascience/plant-research-compendium-ex.git`  to connect local repo with the upstream / cct-datascience copy
 * `git fetch upstream` bring down the changes from the upstream repo
@@ -127,8 +126,7 @@ When you're ready to push changes to GitHub, you need to send a pull request and
     do something
  }`
 
-#9/28 Functions and For Loops
-* Session #7 notes:
+# 9/28 Functions and For Loops
 * `git branch` to check name of branch
 * `git push origin branchname` to push your branch to your origin
 * click link in the message to start a pull request from your branch
