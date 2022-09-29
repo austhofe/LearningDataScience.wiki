@@ -115,14 +115,46 @@ When you're ready to push changes to GitHub, you need to send a pull request and
 * `git checkout -b new-branch-name` to create a new branch
 * If you find yourself copying + pasting code, could writing a custom function help?
 * Function outline:
-* function_name <- function(input) {
-*                  output_value <- do_something(input)
-*                  return(output_value)
-*  }
+* `function_name <- function(input) {
+                 output_value <- do_something(input)
+                return(output_value)`
+ }
 * To comment or uncomment multiple lines: control or command + shift + c
 * Between curly brackets {} is plain R code
 * Between parentheses () are the arguments of a function, separated by commas
 * If statement outline:
-* if (the conditional statement is TRUE) {
-*    do something
-* }
+`if (the conditional statement is TRUE) {
+    do something
+ }`
+
+#9/28 Functions and For Loops
+* Session #7 notes:
+* `git branch` to check name of branch
+* `git push origin branchname` to push your branch to your origin
+* click link in the message to start a pull request from your branch
+* alternatively, navigate to upstream repository on GitHub, click 'New pull request', click 'compare across forks'
+* For loops and apply: you may need this if you're copying and pasting, then changing a few arguments. Some learning curve, but much less prone to error.
+* Example structure of for loop:
+`for (item in list_of_items) {
+  do_something(item)
+}`
+* Can have multiple steps within the curly brackets
+* Objects inside for loop are saved - usually overwritten so reflects the most recent value
+* for loops can be slow, but are often easier to debug where the error occurs
+* loops can be designed for  each value directly or their index
+* Example of index-based for loop:
+`for (i in 1:length(vector)) {
+   do_something(vector[i])
+}`
+* Index-based are suited for pre-defining the output dimensions, which uses less memory than ...
+* "Growing" the vector or dataframe with each iteration of the loop, which aligns more with value-based method (but for smaller tasks it doesn't make a practical difference)
+* vectorized functions - can run on scalars and vectors. Many R operations/functions are already vectorized!
+* if/else conditionals are not vectorized, so a function with an if/else conditional won't run on a vector automatically
+* Such a function can be placed inside a for loop or used with `apply()` to make it work on a vector
+* `install.packages('stringr')` , `library(stringr)`
+* `apply()` family of functions includes `sapply()`, `lapply()`, `tapply()`, and `mapply()`, and can vectorize a custom function without having to use a for loop
+* `sapply()` takes the object you want to run the function on and the function you wish to use. Output is simplified to a vector or matrix (rather than list)
+* `lappply()`  does the same, but output is in a list
+* `tapply()` has an additional argument of grouping vector and applies functions by group
+* `mapply()` runs functions that have multiple arguments that vary (other apply functions work with multiple arguments, but only the first argument of the function can vary). Function is the first argument
+* `map()` from the 'purrr' package is based on `mapply()`, but part of the tidyverse!
