@@ -1,5 +1,7 @@
 I attended the Demystifying APIs for Scientists workshop on 9/28/2022 by David LeBauer.
 
+[Slides](https://docs.google.com/presentation/d/e/2PACX-1vTAx2NWH4xRwshbXvm7e-hXUyF0DBiAOSBOgzCIp_dI71GrCYDlyeEISKUscdIqI_4k2UVoOEtu73Gu/pub?start=false&loop=false&delayms=3000) and the full workshop on [Youtube](https://youtu.be/8BhgSajc430)
+
 # Notes
 ## API Overview
 An API is useful for getting data for analyses. 
