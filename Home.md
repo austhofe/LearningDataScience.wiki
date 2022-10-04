@@ -1,19 +1,22 @@
 # Welcome to the LearningDataScience wiki!
 
-This Wiki is for the Roots for Resilience Research Assistanship. Learn more about [Roots for Resilience](https://datascience.arizona.edu/r4r) from the UArizona Data Science Institute.
+This Wiki is for the Roots for Resilience Research Assistantship. Learn more about [Roots for Resilience](https://datascience.arizona.edu/r4r) from the UArizona Data Science Institute.
 
 ## Tasklist
-- [ ] Determine a project to use for the R for Reproducibility workshop, maybe the Rain analysis?
-- [x] Write a function to merge PRISM data, maybe a loop?
 - [ ] See if python-climate-indices would be a good option for getting drought data for thesis project
+- [x] Determine a project to use for the R for Reproducibility workshop, maybe the Rain analysis?
+- [x] Write a function to merge PRISM data, maybe a loop?
 - [x] [Cyverse Intro Training](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account)
 
 # Updates
+10/5/2022: This past week I attended an API for scientists workshop which was really great. I also turned my main thesis project into a GitHub repository and shared it with my collaborators. We're going to start working on R code together. I also explored README templates, folder project template structures, and best practices for data management plans. I also helped guide a project that I'm on in some better data management practices we could implement for the project.
+  - Issues: I don't have any issues this week - I am really excited about learning all these new tools and implementing them in my work! 
+  - Takeaways: Having a base understanding of an API was really helpful in order to know how to use them. The python-climate-indices, as well as the CRan prism project both use APIs but I didn't previously understood how they worked, so coding was difficult; now I feel like I could try it again with more success.
+
+## Previous Updates
 * 9/28/2022: This week we discussed project management in the FOSS workshops. I really liked the idea of a binding document for a project that details expectations, who is doing what, and the goals/objectives for a project. I was really intimidated about the research object...it seems like a massive project that would take a long time to complete. I'm hoping with the FOSS workshops we'll get more understanding of how to do this type of work in the future.
   - Issues: This week I'm having issues with getting all the health data I need for my project, working through data use agreements, IRB applications, and working with partners to get data at a level that makes sense. We are making slow progress!
   - Takeaways: I merged all of the data for my project with CO and cleaned up my R code so that my filepaths are relational, rather than hard-coded to my own folder. I am planning to turn this R project into a GitHub for my collaborators to provide comments on my code as well!
-
-## Previous Updates
 * 9/21/2022: This week we started the FOSS workshops and discussed open science. I also attended the Reproducibility in R workshops where we learned about branches and forking in GitHub and overall project management using git and GitHub. 
   - Issues: This week I am having issues with pulling in multiple datasets offline and merging them in R. Since I'm working with large datasets of climate data, I've figured out how to do it manually, but it takes awhile, and I'd like to learn how to do it more efficiently.
   - Takeaways: I am seeing how I could use R for my thesis work more clearly. I like the idea of setting up a private repository for my collaborators across states so that we can work together on code and data.
