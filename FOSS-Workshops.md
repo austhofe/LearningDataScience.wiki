@@ -2,6 +2,7 @@ This page is for content learned during the [FOSS workshops](https://cyverse-lea
 
 # Pre-FOSS Workshop
 * [Link to Pre-FOSS Workshop](https://www.youtube.com/playlist?list=PL38WPXpo-ZW3CRC8m7hukwvxL7eZPq0vH)
+* [Link to Hackpad](https://hackmd.io/xo1qsD4ZREGEhVWw7zvOkw?view)
 
 ## Notes
 * Command line interface: how you can navigate and talk with the computer, where you type
