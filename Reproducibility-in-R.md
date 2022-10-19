@@ -156,3 +156,93 @@ When you're ready to push changes to GitHub, you need to send a pull request and
 * `tapply()` has an additional argument of grouping vector and applies functions by group
 * `mapply()` runs functions that have multiple arguments that vary (other apply functions work with multiple arguments, but only the first argument of the function can vary). Function is the first argument
 * `map()` from the 'purrr' package is based on `mapply()`, but part of the tidyverse!
+
+# 10/3 Session Notes
+* Session #9 notes on ggplot2:
+* This plotting tool can only use dataframes as input
+* Overall format of code to create a plot using ggplot
+* `ggplot(data = <DATA>, mapping = aes(<MAPPINGS>)) + 
+     <GEOM_FUNCTION>()`
+* Chaining together pieces uses a `+` , as opposed to the pipe for dplyr
+* First argument to `ggplot` is dataframe to plot, then `mapping` specifies what goes on what axes; then requires at least one `geom_*` function
+* Determine what type of plot it is (scatterplot, histogram, etc.) with `geom_*` function; reference list of different possible plots: https://ggplot2.tidyverse.org/reference/
+* Can save out a plot using assignment operator, e.g.,
+* `surveys_plot <- ggplot(data = surveys, mapping = aes(x = weight, y = hindfoot_length)) +
+     geom_point()`
+* We often start out creating plot interactively before saving it as an object
+* Can use pipes with ggplot, such as piping a dataframe into a ggplot call. Can do intermediate data cleaning steps before the plotting part. Can only do this with one dataframe though.
+* `surveys %>%
+     ggplot(aes(x = weight, y = hindfoot_length) +
+     geom_point()`
+* To change appearance of all points, can add arguments to `geom_*` such as alpha (for opacity) or color.
+* Can change appearance of points by groups in a column, can add `color = col_name` argument to aes function
+* Can choose colors using `scale_color_*` type functions
+
+Session Notes on dpylr
+* If you want to filter on multiple options for a particular column, use `%in%` with a vector of options instead of ==
+* Instead of nesting functions to do multiple data cleaning steps, e.g., `filter(sort(df, -col), co > x)`, or saving out intermediate data object between each step, can use pipe `%>%`
+*  Pipe avoids having to keep track of lots of different intermediate objects and having multiple nested functions that are hard to read
+* Order goes dataframe, pipe, cleaning step 1, pipe, cleaning step 2, pipe, rinse and repeat; see example below
+* `surveys %>% 
+   select(-day) %>% 
+   filter(month >= 7)`
+* Pipe goes at the end of each line
+* Keyboard shortcut for `%>%` is ctrl+shift+M (windows) and cmd+shift+M (apple)
+* Save out final dataframe after cleaning steps with assignment operator, e.g.,
+* `surveys_sub <- surveys %>% 
+   select(-day) %>% 
+   filter(month >= 7)`
+* Pay attention to the order you’re doing steps in; if you change the dataframe in one step, it could affect the next step
+* Use `mutate` to make new columns
+* Format is `mutate(new_col_name = operations on one or more old_col)`
+*  R package udunits is useful for converting between units: https://www.unidata.ucar.edu/software/udunits/
+* `udunits2::ud.convert(col, "current_unit", "new_unit")`
+* Use `relocate` to move around order of columns; can use `.before` and `.after` arguments to specify where columns go
+* Can pipe within a dplyr function, e.g., `mutate(date = paste(year, month, day, sep = "-") %>% as.Date())`
+* split-apply-combine approach is splitting up dataframe by groups and doing some operation on each group
+* Use functions `group_by` and `summarize` ; first function will be on a column or columns, then summarize will create a new column based on operation, e.g.,
+* `surveys %>% 
+   group_by(species_id, sex) %>% 
+   summarize(mean_weight = mean(weight, na.rm = T))`
+* Use `arrange` to sort rows of a dataframe by a column in ascending order, or `arrange(desc())` for descending order
+* Can group by and then summarize but retain all of the original dataframe columns, with the new operation’s column, by doing `group_by` and then `mutate`, with desired operation in the latter function
+* Use `ungroup` when you want to do some calculations on the entire dataframe after doing a grouping
+* Converting dataframes between wide and long formats; recording data is usually easier to do wide, but some data tools like ggplot2 work better with long format data
+* `pivot_wider(dataframe, names_from = col_names, values_from = col_names)`, where first argument are columns that are to be turned into new column names, and values_from are what those new columns will be populated by, e.g.,
+* `sp_by_plot_wide <- sp_by_plot %>% 
+   pivot_wider(names_from = plot_id, 
+               values_from = mean_weight)`
+* `pivot_longer(dataframe, cols = col_names, names_to = "new col names", values_to = "")`, where first argument are which columns to turn into one new column, second argument is what to name new column of column names, and last argument is what the name of the new values column is, e.g., (note that this discludes the species_id column, instead of specifying which columns to include)
+* `sp_by_plot_wide %>% 
+   pivot_longer(cols = -species_id, names_to = "PLOT", values_to = "MEAN_WT")`
+* Animations of pivoting under the “Tidy Data” section of this GitHub repo: https://github.com/gadenbuie/tidyexplain
+
+
+# 10/6 Session Notes
+* Markdown is a text formatting tool, basis of lots of docs, renders plaintext to HTML
+* Easy to edit and read, can be tracked by version control
+* Rmarkdown is a tool to integrate rendered text and executed R code ('literate programming')
+* Use for more comprehensive documentation or reporting
+* Even used for manuscripts and posters!
+* Top of RMarkdown is a yaml header
+* Good resource: https://bookdown.org/yihui/rmarkdown/
+* Text in RMarkdown is written in Markdown, renders upon clicking 'Knit'
+* Can add R code chunks by clicking from the green button, or by typing
+```{r}
+```
+or option + command + i
+* R code goes between the two sets of ```
+* In the console, R code chunks use your existing working directory. When knitting, the Rmd assumes the working directory is the folder where the Rmd is saved.
+* tldr; connection errors can result from different working directories
+* R code chunks have many options that can be added to the `{r}`
+* `{r, echo = FALSE}`
+* chunks can be named for easier navigation in a long Rmd
+* https://yihui.org/knitr/options/
+* R code can be integrated into text, e.g., `r length(unique(data$species_id))`
+* Equations can be rendered in the text sections between $'s, e.g, `$\alpha = 0.05$`
+* Visual mode renders the text sections, a good way to get feedback and improve familiarity with Markdown
+* A Render tab opens when knitting, akin to a new console
+* One benefit of knitting to html is publishing, either to RStudio Connect (UA has a license, need to register) or to Rpubs
+* README's describe project as a whole, often a .md (Markdown) file
+* Typically saved in root project folder as README.md
+* Standard sections can differ between research compendia vs. software
