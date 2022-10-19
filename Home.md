@@ -3,16 +3,24 @@
 This Wiki is for the Roots for Resilience Research Assistantship. Learn more about [Roots for Resilience](https://datascience.arizona.edu/r4r) from the UArizona Data Science Institute.
 
 ## Tasklist
-- [ ] See if python-climate-indices would be a good option for getting drought data for thesis project
+- [ ] commit GitHub code to repository for collaborators, add relevant climate data
+- [ ] work on the README for the repository
+- [ ] summarize initial results for CO team
+- [ ] work on presentation for symposium
+- [x] See if python-climate-indices would be a good option for getting drought data for thesis project
 - [x] Determine a project to use for the R for Reproducibility workshop, maybe the Rain analysis?
 - [x] Write a function to merge PRISM data, maybe a loop?
 - [x] [Cyverse Intro Training](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account)
 
 # Updates
-* 10/19/2022
+* 10/19/2022: This past week I played catch up with the FOSS workshops, and finished my R for Reproducibility project. I will share results from that tomorrow in our Thursday session. This project was the beginning of the project I'll be using for R4R, creating a GitHub repo for my collaborators across 4 states. 
+  - Issues: Since I am using health data, I am wary about putting all of the data in GitHub, even though it's a private repository. I am trying to figure out what I can share, and what I can't, but still make the project reproducible for the states.
+  - Takeaways: The FOSS workshop on Git and GitHub using the terminal in Cyverse was really helpful. Since I knew how to do that in R already, this helped solidify my learning and teach me something new!
 
 ## Previous Updates
-* 10/12/2022
+* 10/12/2022: This past week I set up a repo for my thesis project and collaborations and began working on a README and file structure. I invited my first collaborator into the GitHub who was interested in how it gets set up. I am using R to push and pull changes to the repo.
+  - Issues: This week I am trying to find the balance between documentation and progress on the project. I spent much more time documenting and less time on actually doing the project, so I'm hoping to get more done next week!
+  - Takeaways: Using R to push changes to GitHub is not as difficult of a task. As long as I continue to use those skills, over time I think it will be easier to remember the code and not have to look it up each time. I am also really really thankful for all the people supporting me on my thesis project, so many collaborators have helped to get it up an running!
 * 10/5/2022: This past week I attended an API for scientists workshop which was really great. I also turned my main thesis project into a GitHub repository and shared it with my collaborators. We're going to start working on R code together. I also explored README templates, folder project template structures, and best practices for data management plans. I also helped guide a project that I'm on in some better data management practices we could implement for the project.
   - Issues: I don't have any issues this week - I am really excited about learning all these new tools and implementing them in my work! 
   - Takeaways: Having a base understanding of an API was really helpful in order to know how to use them. The python-climate-indices, as well as the CRan prism project both use APIs but I didn't previously understood how they worked, so coding was difficult; now I feel like I could try it again with more success.
