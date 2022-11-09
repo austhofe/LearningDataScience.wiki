@@ -5,8 +5,8 @@ This Wiki is for the Roots for Resilience Research Assistantship. Learn more abo
 ## Tasklist
 - [ ] commit GitHub code to repository for collaborators, add relevant climate data and code
 - [ ] pull monthly climate data from PRISM, re-merge and re-run analyses
-- [ ] work on the README for the repository
-- [ ] work on AZ and NM results
+- [x] work on the README for the repository
+- [x] work on AZ and NM results
 - [x] summarize initial results for CO team
 - [x] work on presentation for symposium
 - [x] See if python-climate-indices would be a good option for getting drought data for thesis project
@@ -15,11 +15,15 @@ This Wiki is for the Roots for Resilience Research Assistantship. Learn more abo
 - [x] [Cyverse Intro Training](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account)
 
 # Updates
+* 11/9/2022: This past week I had a few presentations with collaborators and I was able to show them a first iteration of the GitHub repository. They had some helpful feedback to share so I am working on integrating that.
+  - Issues: I attended R office hours and got some support for my code. I am still running into issues with merging, but I hope to get that figured out this week. I was also struggling to understand how containers would work with PHI, but the session yesterday and the content shared from Heidi was really helpful!
+  - Takeaways: Having the feedback from my collaborators was really helpful in thinking through the preliminary results, and in moving forward with developing the compendium for them. I am hopeful that it will be used by them more frequently now that they have seen it and how it works.
+
+## Previous Updates
 * 11/2/2022: This past week I presented initial results to my CO collaborators and am working on the code and repositories for the other states. I also scheduled my department talk for R4R and am working on that PPT too.
   - Issues: I'm having some trouble aggregating my code to weekly level. I'm going to the R drop-in hours next week for some support.
   - Takeaways: I really appreciated seeing everyone in person on Tuesday! It was nice to see how our research might overlap and meet the whole data science team in person. I am learning a lot from the FOSS workshops with all the additional resources they share in the modules.
 
-## Previous Updates
 * 10/26/2022: This past week I presented my progress on my project for R for Reproducibility, which is also the same project I'll use for R4R. I am developing a research compendium for my collaborators to submit code and data changes to in GitHub, and use it for future manuscripts and reports.
   - Issues: None to report this week, I am making good progress!
   - Takeaways: The FOSS workshop on reproducibility in GitHub was a lot of what I learned in the R workshop, but focusing more on the command line. I prefer to use the terminal in R for my GitHub connections since I'm already working in R but it's nice to know there are other options. I also really appreciated meeting Carlos and Jordan in person for dinner and getting to learn more about their careers and studies.
