@@ -3,8 +3,10 @@
 This Wiki is for the Roots for Resilience Research Assistantship. Learn more about [Roots for Resilience](https://datascience.arizona.edu/r4r) from the UArizona Data Science Institute.
 
 ## Tasklist
-- [ ] commit GitHub code to repository for collaborators, add relevant climate data and code
-- [ ] pull monthly climate data from PRISM, re-merge and re-run analyses
+- [ ] Run weekly analysis
+- [ ] commit data and output folders to repo for collaborators
+- [x] commit GitHub code to repository for collaborators, add relevant climate data and code
+- [x] pull monthly climate data from PRISM, re-merge and re-run analyses
 - [x] work on the README for the repository
 - [x] work on AZ and NM results
 - [x] summarize initial results for CO team
@@ -15,11 +17,15 @@ This Wiki is for the Roots for Resilience Research Assistantship. Learn more abo
 - [x] [Cyverse Intro Training](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/#access-and-search-the-cyverse-learning-account)
 
 # Updates
+* 11/16/2022: This past week i have been working on presentations for collaborators and running the monthly models for outputs. I discovered an error in my monthly code which was providing inaccurate results, since that's been fixed I was able to re-run the analyses and summarize the information to a R Markdown document for each state. I'll update these documents and commit them to the repo as we go.
+  - Issues: I am still having problems with merging by week, but after discovering the lubridate package I think that will take care of the majority of the issues I'm having. 
+  - Takeaways: It's interesting to learn that some of the base R functions aren't considered the normal functions to use, for example I was using the string to frame function in R to gather date information, but the lubridate package is actually considered the standard. It's a good learning experience for me to check for packages before trying to hard code anything in R first. Working on the FOSS presentations was great to learn from the other students working on repositories from their project. I am excited to hear more from the other groups on Thursday. 
+
+## Previous Updates
 * 11/9/2022: This past week I had a few presentations with collaborators and I was able to show them a first iteration of the GitHub repository. They had some helpful feedback to share so I am working on integrating that.
   - Issues: I attended R office hours and got some support for my code. I am still running into issues with merging, but I hope to get that figured out this week. I was also struggling to understand how containers would work with PHI, but the session yesterday and the content shared from Heidi was really helpful!
   - Takeaways: Having the feedback from my collaborators was really helpful in thinking through the preliminary results, and in moving forward with developing the compendium for them. I am hopeful that it will be used by them more frequently now that they have seen it and how it works.
 
-## Previous Updates
 * 11/2/2022: This past week I presented initial results to my CO collaborators and am working on the code and repositories for the other states. I also scheduled my department talk for R4R and am working on that PPT too.
   - Issues: I'm having some trouble aggregating my code to weekly level. I'm going to the R drop-in hours next week for some support.
   - Takeaways: I really appreciated seeing everyone in person on Tuesday! It was nice to see how our research might overlap and meet the whole data science team in person. I am learning a lot from the FOSS workshops with all the additional resources they share in the modules.
